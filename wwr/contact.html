@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Rafting Company</title>
+    <meta name="description" content="Contact our rafting company for questions, reservations, and rafting adventures.">
+    <meta name="author" content="Raeanna">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+<body>
+    <header>
+        <img src="images/logo.jpeg" alt="Rafting company logo">
+        <nav>   
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+<main>
+    <section class="contact-info">
+<h1>Contact Us</h1>
+<h2>Rapids Rafting</h2>
+<p>123 River Road, Boise, Idaho</p>
+<p>Phone: (208) 555-0100</p>
+<p>Email: info@example.com</p>
+</section>
+<section class="contact-map">
+    <h2>Our Location</h2>
+    <iframe
+        src="https://maps.google.com/maps?q=Boise,Idaho&output=embed"
+        width="600"
+        height="300"
+        loading="lazy"
+        title="Rapids Rafting Location">
+    </iframe>
+</section>
+<section class="contact-form">
+    <h2>Send Us a Message</h2>
+
+    <form>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <fieldset>
+            <legend>Message Purpose</legend>
+
+            <label>
+                <input type="radio" name="purpose" value="general" required>
+                General Inquiry
+            </label>
+
+            <label>
+                <input type="radio" name="purpose" value="reservation">
+                Reservation Question
+            </label>
+
+            <label>
+                <input type="radio" name="purpose" value="suggestion">
+Website Suggestion
+            </label>
+                 </fieldset>
+
+            <label for="message">Message:</label>
+<textarea id="message" name="message" rows="5" required></textarea>
+
+            <label>
+                <input type="checkbox" name="newsletter">
+Please subscribe me to the monthly newsletter.
+            </label>
+
+                <button type="submit">Send Message</button>
+</form>
+</section>
+<section class="employees">
+    <h2>Meet Our Team</h2>
+
+    <div class="employee-gallery">
+        <figure>
+            <img src="images/employee1.jpg" alt="Rafting guide">
+            <figcaption>James - Rafting Guide</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/employee2.jpg" alt="Trip coordinator">
+            <figcaption>Sarah - Trip Coordinator</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/employee3.jpg" alt="Safety instructor">
+            <figcaption>Michael - Safety Instructor</figcaption>
+        </figure>
+    </div>
+</section>
+</main>
+
+
+<footer>
+   <p>© 2026 Rapids Rafting | Raeanna</p>
+   <nav class="socialmedia">
+     <a href="https://facebook.com">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/facebook.svg" alt="Facebook">
+     </a>
+     <a href="https://instagram.com">
+       <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/instagram.svg" alt="Instagram">
+     </a>
+     <a href="https://youtube.com">
+       <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/youtube.svg" alt="YouTube">
+     </a>
+  </nav>
+</footer>
+</body>
+</html>
