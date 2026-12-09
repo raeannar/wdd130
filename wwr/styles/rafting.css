@@ -238,3 +238,83 @@ footer {
     padding: 10px;
     font-weight: bold;
 }
+
+/* Home Page */
+
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.home-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.newsletter {
+    padding: 30px;
+    text-align: center;
+}
+
+.newsletter form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+
+.call-to-action {
+    text-align: center;
+    padding: 30px;
+}
+
+.call-to-action a {
+    display: inline-block;
+    background-color: #174b60;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Trips Page */
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.trip-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.trip-grid h2 {
+    text-align: center;
+}
+
+.trip-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.trip-table th,
+.trip-table td {
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+}
+
+.trip-table th {
+    background-color: #174b60;
+    color: white;
+}
